@@ -12,10 +12,6 @@ Lautstärken, Scroll, Trefferfenster und Versatz liegen unter Einstellungen. All
 
 ## Hosten
 
-Die Vorschau hier bleibt, wie sie ist. Für einen öffentlichen Link über GitHub:
+Die öffentliche Seite ist [theblindedone.github.io/drum-practic](https://theblindedone.github.io/drum-practic/). Der Quellcode liegt in [TheBlindedOne/taktwerk](https://github.com/TheBlindedOne/taktwerk).
 
-1. Lege auf GitHub ein **öffentliches** Repository an (zum Beispiel `taktwerk`) und lade dieses Projekt hoch — ohne den Ordner `node_modules`.
-2. Öffne im Repository **Settings → Pages** und stelle die Quelle auf **GitHub Actions**.
-3. Der Workflow startet von selbst. Nach ein, zwei Minuten steht der Link in dem grünen Lauf, ungefähr so: `https://DEIN-NAME.github.io/taktwerk/`
-
-Der Link funktioniert auf Windows, iPad und iPhone, ohne Installation. Ein neues Hochladen aktualisiert die Seite.
+Sie läuft auf Windows, iPad und iPhone, ohne Installation.
